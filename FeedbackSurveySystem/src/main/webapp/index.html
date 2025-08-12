@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Feedback Survey</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        form {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            background-color:red;
+            border-radius:10px;
+            color:white;
+        }
+        h2 {
+        color:blue;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #007bff;
+        }
+        section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+        aside {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            margin-bottom: 20px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+        label {
+            font-weight: bold;
+        }
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+        }
+        #submit {
+            background-color: #28a745;
+        }
+        #reset {
+            background-color: #dc3545;
+        }
+        .section-container {
+        background-color:pink;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="#" method="post">
+        
+        <header>
+            <h1>Website Feedback Survey</h1>
+            <p>We value your opinion. Please take a minute to share your thoughts.</p>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class = "section-container">
+                <h2>Personal Information</h2>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="10" max="100">
+            </section>
+
+            <section class = "section-container">
+                <h2>Website Rating</h2>
+                <label for="design-rating">Rate website design (1-10):</label>
+                <input type="range" id="design-rating" name="design-rating" min="1" max="10">
+
+                <p>Rate content quality:</p>
+                <input type="radio" id="excellent" name="content-quality" value="excellent">
+                <label for="excellent">Excellent</label><br>
+                <input type="radio" id="good" name="content-quality" value="good">
+                <label for="good">Good</label><br>
+                <input type="radio" id="average" name="content-quality" value="average">
+                <label for="average">Average</label><br>
+                <input type="radio" id="poor" name="content-quality" value="poor">
+                <label for="poor">Poor</label>
+
+                <label for="most-visited-page">Most visited page:</label>
+                <select id="most-visited-page" name="most-visited-page">
+                    <option value="home">Home</option>
+                    <option value="blog">Blog</option>
+                    <option value="products">Products</option>
+                    <option value="contact">Contact</option>
+                </select>
+            </section>
+
+            <section class = "section-container">
+                <h2>Suggestions</h2>
+                <label for="suggestions">Comments/Suggestions:</label>
+                <textarea id="suggestions" name="suggestions" rows="5"></textarea>
+
+                <input type="checkbox" id="contact-agreement" name="contact-agreement">
+                <label for="contact-agreement">I agree to be contacted regarding my feedback</label>
+            </section>
+
+            <aside>
+                <p><strong>Why your feedback matters:</strong></p>
+                <p>Your feedback helps us improve our website experience for everyone. Thank you!</p>
+            </aside>
+        </main>
+
+        <div>
+            <button type="submit" id="submit">Submit</button>
+            <button type="reset" id="reset">Reset</button>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Website Survey</p>
+        </footer>
+
+    </form>
+
+</body>
+</html>
